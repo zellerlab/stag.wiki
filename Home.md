@@ -11,6 +11,12 @@ Classify genomes or MAGs
 --------
 - [Classify genomes](https://github.com/zellerlab/stag/wiki/Classify-genomes)
 
+Available STAG databases
+--------
+- [Marker genes databases](https://github.com/zellerlab/stag/wiki/Marker-genes-databases)
+- [16S amplicon databases](https://github.com/zellerlab/stag/wiki/16S-amplicon-databases)
+- [Genomes databases](https://github.com/zellerlab/stag/wiki/Genomes-databases)
+
 Build your own STAG database
 --------
 - [Build STAG database for genes](https://github.com/zellerlab/stag/wiki/Build-STAG-database-for-genes)
