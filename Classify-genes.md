@@ -16,7 +16,7 @@ AAGCTTAGCTACGATCGATCGATTATTGCAGTTTCGATCGATCGATCGATCGGGCTATACACGATCAA
 
 The stag database should be trained on the same gene families of the sequence to annotate. For example, the 16S gene is a marker gene that is widely used, and there are stag databases available for this marker gene. See [Marker genes databases](https://github.com/zellerlab/stag/wiki/Marker-genes-databases) for a full list.
 
-Other marker genes are used for building taxonomic trees and can be used for stag. If you don't find your favorite marker gene in the list of available databases, you can build your own database: .
+Other marker genes are used for building taxonomic trees and can be used for stag. If you don't find your favorite marker gene in the list of available databases, you can build your own database: [Build a STAG database](https://github.com/zellerlab/stag/wiki/Build-STAG-database-for-genes).
 
 And a stag database `test_db.stagDB` which was trained on the gene family of interest, you can annotate the sequences in `unknown_seq.fasta` with:
 ```
