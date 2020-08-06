@@ -1,6 +1,6 @@
 Installation
 --------
-Look at [Installation wiki](https://github.com/AlessioMilanese/stag/wiki/Installation)  for more information.
+Look at [Installation wiki](https://github.com/zellerlab/stag/wiki/Installation)  for more information.
 
 Classify genes or 16S amplicon
 --------
@@ -13,4 +13,4 @@ Build your own STAG database
 --------
 
 
-- [What to do if you don't have a hmm file](https://github.com/AlessioMilanese/stag/wiki/Create-hmm-file) 
+- [What to do if you don't have a hmm file](https://github.com/zellerlab/stag/wiki/Create-hmm-file) 
