@@ -18,7 +18,7 @@ The stag database should be trained on the same gene families of the sequence to
 
 Other marker genes are used for building taxonomic trees and can be used for stag. If you don't find your favorite marker gene in the list of available databases, you can build your own database: [Build a STAG database](https://github.com/zellerlab/stag/wiki/Build-STAG-database-for-genes).
 
-And a stag database `test_db.stagDB` which was trained on the gene family of interest, you can annotate the sequences in `unknown_seq.fasta` with:
+Given a stag database `test_db.stagDB`, you can annotate the sequences in `unknown_seq.fasta` with:
 ```
 stag classify -d test_db.stagDB -i unknown_seq.fasta
 ```
