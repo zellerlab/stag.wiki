@@ -4,7 +4,7 @@ You need two inputs to classify gene sequences:
 - a fasta file with the genes to annotate;
 - a stag database constructed for the genes that you want to annotate.
 
-Given a fasta file (let's say `unknown_seq.fasta`) that contains the genes to annotate;, like this:
+Given a fasta file (let's say `unknown_seq.fasta`) that contains the genes to annotate; like this:
 ```
 >geneA
 ATCTTACGTTAGCTACGATCGATCGATTATTGCAGTTTCGATCGATCGATCGATCGGGCTATACACGATCA
