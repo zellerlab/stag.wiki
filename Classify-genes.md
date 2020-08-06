@@ -1,3 +1,5 @@
+Basic function
+--------
 You need two inputs to classify gene sequences:
 - a fasta file with the genes to annotate;
 - a stag database constructed for the genes that you want to annotate.
@@ -23,5 +25,39 @@ sequence	taxonomy
 geneA	d__Bacteria;p__Firmicutes;c__Bacilli;o__Staphylococcales;f__Staphylococcaceae;g__Staphylococcus
 geneB	d__Bacteria
 geneC	d__Bacteria;p__Proteobacteria;c__Gammaproteobacteria
+```
+
+
+Use protein sequences
+--------
+Many hmms (which are used at the basis of the stag database) are trained on proteins. It's possible in `stag` to align protein sequences and then convert it to a nucleotide alignment that is used for the classification. For this you will need the `-p` command.
+
+In this case we need three inputs:
+- the nucleotide fasta file,
+- the protein fasta file,
+- the stag database.
+
+Note that the nucleotide and protein fasta files should have the same number of sequences and the same headers (not necessarily in the same order).
+Example gene input (`unk_seq.fna`):
+```
+>RS_GCF_003862755.1
+ATGGCTGCCCAAAAAAATGACGGTGCAAAAACTAAAAAAAGGTTTAGTTTGTTTGGATACTTAAAAGAAACTAAACAAGAATTAAAAAGAGTTACATGGCCGACAAAAAAGGAACTGTTTAAAAACACAAGTATAGTTTTAACTGTAGTTATTTCATGCACTATATTAGTATGGGGTATAGACACTATATTATCTGGTGCACTAGCGTTATTACTAAAATAG
+>RS_GCF_003336745.1
+ATGTTTACCCGGATTGTTCGCTACTTCCAGGAGGCCCGGGCCGAGCTTGCCCGGGTCACCTGGCCCACGCGGGAGCAGATCGTGGAGGGCACCCAGGCCATTTTGGTTTTCACCGTGGTGTCCATGGTGATCCTGGGGTTCTACGATCTCGTCTTCCGGTTCCTGATAGGGCTTGTGCGATGA
+```
+
+Example protein input (`unk_seq.faa`):
+```
+>RS_GCF_003862755.1
+MAAQKNDGAKTKKRFSLFGYLKETKQELKRVTWPTKKELFKNTSIVLTVVISCTILVWGIDTILSGALALLLK*
+>RS_GCF_003336745.1
+MFTRIVRYFQEARAELARVTWPTREQIVEGTQAILVFTVVSMVILGFYDLVFRFLIGLVR*
+```
+
+You can then annotate the sequences with:
+```
+with:
+```
+stag classify -d test_db.stagDB -i unk_seq.fna -p unk_seq.faa
 ```
 
