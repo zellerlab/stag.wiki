@@ -4,7 +4,7 @@ You need two inputs to classify gene sequences:
 - a fasta file with the genes to annotate;
 - a stag database constructed for the genes that you want to annotate.
 
-Given a fasta file (let's say `unknown_seq.fasta`) that contains the genes to annotate; like this:
+The fasta file (let's say `unknown_seq.fasta`) that contains the marker genes to annotate; would look like this:
 ```
 >geneA
 ATCTTACGTTAGCTACGATCGATCGATTATTGCAGTTTCGATCGATCGATCGATCGGGCTATACACGATCA
@@ -13,6 +13,10 @@ GGATCGTTAGCTACGATCGATCGATTATTGCAGTTTCGATCGATCGATCGATCGGGCTATACACGAGCATTCGT
 >geneC
 AAGCTTAGCTACGATCGATCGATTATTGCAGTTTCGATCGATCGATCGATCGGGCTATACACGATCAA
 ```
+
+The stag database should be trained on the same gene families of the sequence to annotate. For example, the 16S gene is a marker gene that is widely used, and there are stag databases available for this marker gene. See []() for a full list.
+
+Other marker genes are used for building taxonomic trees and can be used for stag.
 
 And a stag database `test_db.stagDB` which was trained on the gene family of interest, you can annotate the sequences in `unknown_seq.fasta` with:
 ```
@@ -26,6 +30,8 @@ geneA	d__Bacteria;p__Firmicutes;c__Bacilli;o__Staphylococcales;f__Staphylococcac
 geneB	d__Bacteria
 geneC	d__Bacteria;p__Proteobacteria;c__Gammaproteobacteria
 ```
+
+The stag database can be constructed, or you can check from the list of available 
 
 You can re-direct the output with `-o`. For example, with the call:
 ```
