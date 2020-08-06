@@ -27,6 +27,12 @@ geneB	d__Bacteria
 geneC	d__Bacteria;p__Proteobacteria;c__Gammaproteobacteria
 ```
 
+You can re-direct the output with `-o`. For example, with the call:
+```
+stag classify -d test_db.stagDB -i unknown_seq.fasta -o res.tax
+```
+
+The taxonomy annotation results are saved in `res.tax`.
 
 Use protein sequences
 --------
@@ -55,8 +61,6 @@ MFTRIVRYFQEARAELARVTWPTREQIVEGTQAILVFTVVSMVILGFYDLVFRFLIGLVR*
 ```
 
 You can then annotate the sequences with:
-```
-with:
 ```
 stag classify -d test_db.stagDB -i unk_seq.fna -p unk_seq.faa
 ```
