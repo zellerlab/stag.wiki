@@ -31,7 +31,7 @@ geneB	d__Bacteria
 geneC	d__Bacteria;p__Proteobacteria;c__Gammaproteobacteria
 ```
 
-The stag database can be constructed, or you can check from the list of available 
+Where there are two columns, the gene and the taxonomy annotation. 
 
 You can re-direct the output with `-o`. For example, with the call:
 ```
@@ -70,4 +70,17 @@ You can then annotate the sequences with:
 ```
 stag classify -d test_db.stagDB -i unk_seq.fna -p unk_seq.faa
 ```
+
+
+
+
+
+Print more information about the classification
+--------
+Using the `-l` option is possible to print more information. For example, with the same 3 genes as in the basic function, if we call:
+```
+stag classify -d test_db.stagDB -i unknown_seq.fasta -l
+```
+
+We obtain:
 
