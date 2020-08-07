@@ -108,7 +108,8 @@ d__Bacteria/p__Firmicutes/c__Bacilli/o__Staphylococcales/f__Staphylococcaceae/g_
 ```
 5
 ```
-In this case, 5 means genus (we start from 0 kingdom to 6 species)
+In this case, 5 means genus (we start from 0 kingdom to 6 species).
+
 5. `prob_from_classifiers`: The probability returned from the node classifiers:
 ```
 1/0.9996797005962708/0.9996797005962708/0.9977143628716445/0.9979136086663344/0.9981659184151056/0.5
