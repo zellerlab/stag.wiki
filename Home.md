@@ -20,5 +20,6 @@ Available STAG databases
 Build your own STAG database
 --------
 - [Build STAG database for genes](https://github.com/zellerlab/stag/wiki/Build-STAG-database-for-genes)
+- [Build STAG database for 16S amplicon](https://github.com/zellerlab/stag/wiki/Build-STAG-database-for-16S-amplicon)
 - [Build STAG database for genomes](https://github.com/zellerlab/stag/wiki/Build-STAG-database-for-genomes)
 - [What to do if you don't have a hmm file](https://github.com/zellerlab/stag/wiki/Create-hmm-file) 
