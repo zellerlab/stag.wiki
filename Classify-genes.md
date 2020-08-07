@@ -92,29 +92,29 @@ geneC	d__Bacteria;p__Proteobacteria;c__Gammaproteobacteria	d__Bacteria/p__Proteo
 
 Let's analyse the result for the first gene, by column:
 
-1. `sequence`: name of the gene:
+**1.** `sequence`: name of the gene:
 ```
 geneA
 ```
-2. `taxonomy`: Assigned taxonomy
+**2.** `taxonomy`: Assigned taxonomy
 ```
 d__Bacteria;p__Firmicutes;c__Bacilli;o__Staphylococcales;f__Staphylococcaceae;g__Staphylococcus
 ```
-3. `full_taxonomy`: Taxonomy till the species level:
+**3.** `full_taxonomy`: Taxonomy till the species level:
 ```
 d__Bacteria/p__Firmicutes/c__Bacilli/o__Staphylococcales/f__Staphylococcaceae/g__Staphylococcus/s__Staphylococcus simiae
 ```
-4. `selected_level`: Where to to stop in the taxonomy classification:
+**4.** `selected_level`: Where to to stop in the taxonomy classification:
 ```
 5
 ```
 In this case, 5 means genus (we start from 0 kingdom to 6 species).
 
-5. `prob_from_classifiers`: The probability returned from the node classifiers:
+**5.** `prob_from_classifiers`: The probability returned from the node classifiers:
 ```
 1/0.9996797005962708/0.9996797005962708/0.9977143628716445/0.9979136086663344/0.9981659184151056/0.5
 ```
-6. `prob_per_level`: The probability to select the correct level: 
+**6.** `prob_per_level`: The probability to select the correct level: 
 ```
 0:0.006393431853422304/1:0.005266701312510876/2:0.011690768768250214/3:0.031145855210536134/4:0.08039881801318638/5:0.6854467029792982/6:0.3791790859162732
 ```
