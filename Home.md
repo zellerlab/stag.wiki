@@ -2,13 +2,10 @@ Installation
 --------
 Look at [Installation wiki](https://github.com/zellerlab/stag/wiki/Installation)  for more information.
 
-Classify genes or 16S amplicon
+Classify sequences
 --------
 - [Classify genes](https://github.com/zellerlab/stag/wiki/Classify-genes)
 - [Classify 16S amplicon data](https://github.com/zellerlab/stag/wiki/Classify-16S-amplicon-data)
-
-Classify genomes or MAGs
---------
 - [Classify genomes](https://github.com/zellerlab/stag/wiki/Classify-genomes)
 
 Available STAG databases
