@@ -4,4 +4,4 @@ What change is the stag database: for 16S amplicon, you need to use a database t
 
 There are stag databases for this available at: [16S amplicon databases](https://github.com/zellerlab/stag/wiki/16S-amplicon-databases).
 
-Or, you can build a new database, more info in: [Build STAG database for 16S amplicon](https://github.com/zellerlab/stag/wiki/Build-STAG-database-for-16S-amplicon)
+Or, you can build a new database. More info at: [Build STAG database for 16S amplicon](https://github.com/zellerlab/stag/wiki/Build-STAG-database-for-16S-amplicon)
