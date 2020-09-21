@@ -25,3 +25,5 @@ The directory `result/dir` contains three directories and one file:
 - dir `genes_predictions` contains one file per genome, with the classification of the single marker genes. Note that if a marker gene was not present in the genome, then it will not be present in this file.
 - dir `MG_sequences` contains all the marker gene extracted from the genomes. There are two files per marker gene, one containing the gene sequences and one containing the protein sequences.
 - dir `MG_ali` containing the stag alignments of the genes.
+
+_NOTE:_ the `genome_annotation` is obtained by first concatenating the alignments of the single genes and then classifying this. If the genome (or MAG) is not complete and some marker genes are missing, then the classification will be of poor quality. In this case, it would make sense to check the annotation of the single genes. We will implement a better way to merge this two annotations soon.
