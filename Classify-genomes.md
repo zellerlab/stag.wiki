@@ -15,3 +15,13 @@ stag classify_genome -D directory/with/fasta/genomes [...]
 
 Second, you need the STAG database (`-d`). You can either use one that we already compiled ([link](https://github.com/zellerlab/stag/wiki/Genomes-databases)), or you can create one yourself ([link](https://github.com/zellerlab/stag/wiki/Build-STAG-database-for-genomes)).
 
+Finally, you need to provide a path where to save the result:
+```
+stag classify_genome -o result/dir [...]
+```
+
+The directory `result/dir` contains three directories and one file:
+- file `genome_annotation` contains the annotation for each genome (one per line)
+- dir `genes_predictions` contains one file per genome, with the classification of the single marker genes. Note that if a marker gene was not present in the genome, then it will not be present in this file.
+- dir `MG_sequences` contains all the marker gene extracted from the genomes. There are two files per marker gene, one containing the gene sequences and one containing the protein sequences.
+- dir `MG_ali` containing the stag alignments of the genes.
