@@ -1,13 +1,17 @@
-WARNING: CLASSIFICATION OF GENOMES NEED TO BE UPDATED
---
+You need three inputs:
+1. the genome fasta file(s) (`-i` or `-D`)
+2. a STAG database for genomes (`-d`)
+3. the path where to save the result (`-o`)
 
-It is possible to classify genomes and MAGs with the command `stag classify_genome`.
-
-You will need a genome stag database and a genome in fasta format:
+You can provide the input genome fasta with `-i`, if you want to classify only one genome (example `unknown_genome.fa`):
 ```
-stag classify_genome -d genome_DB.stagDB -i genome_seq.fasta
+stag classify_genome -i unknown_genome.fa [...]
+```
+You can give as input all fasta files inside a directory with the `-D` command:
+```
+stag classify_genome -D directory/with/fasta/genomes [...]
 ```
 
-It is possible to classify all genomes in a directory with the parameter `-D`.
 
-**Warning:** The command `stag classify genome` as well as this page are still under development/construction.
+Second, you need the STAG database (`-d`). You can either use one that we already compiled ([link](https://github.com/zellerlab/stag/wiki/Genomes-databases)), or you can create one yourself ([link](https://github.com/zellerlab/stag/wiki/Build-STAG-database-for-genomes)).
+
