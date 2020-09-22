@@ -21,4 +21,18 @@ stag create_db -s concatenated_alis.tsv -x taxonomy_file -a dummy_file -o concat
 
 will produce the needed database.
 
+### __Create STAG database for concatenated sequences__
 
+We need a file that will contain the genes hmm thresholds. The thresholds refer to the `full sequence / score` returned from `hmmsearch`.
+This is a tab separated file like:
+```
+COG12.stagDB   60
+COG18.stagDB   120
+```
+
+where the first column should have the same name as the single genes stag database, and the second column is the threshold score.
+
+Note that the order of the genes MUST be the same as the order used in the concatenation of genes to create `concatenated_ali.stagDB`.
+
+Create final STAG database
+----
