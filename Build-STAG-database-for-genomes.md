@@ -19,5 +19,6 @@ A call like:
 stag create_db -s concatenated_alis.tsv -x taxonomy_file -a dummy_file -o concatenated_ali.stagDB
 ```
 
+will produce the needed database.
 
 
