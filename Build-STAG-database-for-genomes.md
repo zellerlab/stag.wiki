@@ -24,7 +24,7 @@ will produce the needed database.
 ### __Create STAG database for concatenated sequences__
 
 We need a file that will contain the genes hmm thresholds. The thresholds refer to the `full sequence / score` returned from `hmmsearch`.
-This is a tab separated file like:
+This is a tab separated file (let's call it `thresholds.tsv`) like:
 ```
 COG12.stagDB   60
 COG18.stagDB   120
@@ -36,3 +36,13 @@ Note that the order of the genes MUST be the same as the order used in the conca
 
 Create final STAG database
 ----
+
+We can create the genome STAG database with:
+```
+stag train_genome -i COG12.stagDB,COG18.stagDB -T thresholds.tsv -C concatenated_ali.stagDB -o genomes.stagDB
+```
+
+Now, you can classify a genome with:
+```
+stag classify_genome -d genomes.stagDB [...]
+```
