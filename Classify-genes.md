@@ -108,7 +108,7 @@ d__Bacteria/p__Firmicutes/c__Bacilli/o__Staphylococcales/f__Staphylococcaceae/g_
 ```
 5
 ```
-In this case, 5 means genus (we start from 0 kingdom to 6 species).
+In this case, 5 means genus (we start from 0 kingdom to 6 species). **Note** that level `-1` means that the taxonomic level could not be predicted.
 
 **5.** `prob_from_classifiers`: The probability returned from the node classifiers:
 ```
@@ -118,7 +118,7 @@ In this case, 5 means genus (we start from 0 kingdom to 6 species).
 ```
 0:0.006393431853422304/1:0.005266701312510876/2:0.011690768768250214/3:0.031145855210536134/4:0.08039881801318638/5:0.6854467029792982/6:0.3791790859162732
 ```
-Where `0:0.006393431853422304` means that the probability that we should stop at the `0` level is `0.0063`. The highest probability is `0.6854` of level `5`, and that is why `selected_level` is `5` and we stop at the genus level.
+Where `0:0.006393431853422304` means that the probability that we should stop at the `0` level is `0.0063`. The highest probability is `0.6854` of level `5`, and that is why `selected_level` is `5` and we stop at the genus level.  **Note** the probability for `-1` means that the taxonomic level cannot be predicted.
 
 **7.** `n_aligned_characters`: number of characters that map to internal states of the hmm:
 ```
