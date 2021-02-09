@@ -21,7 +21,7 @@ stag create_db -s concatenated_alis.tsv -x taxonomy_file -a dummy_file -o concat
 
 will produce the needed database.
 
-### __Create STAG database for concatenated sequences__
+### __Define HMM thresholds__
 
 We need a file that will contain the genes hmm thresholds. The thresholds refer to the `full sequence / score` returned from `hmmsearch`.
 This is a tab separated file (let's call it `thresholds.tsv`) like:
