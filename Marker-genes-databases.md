@@ -2,8 +2,8 @@ List of available marker gene stag databases for the 16S rRNA gene:
 
 | Gene | Taxonomy used |  Link |
 | --- | ---  | --- |
-| full-length 16S gene | GTDB 89 | [link](https://www.embl.de/download/zeller/STAG/databases/0.7/genes/16S/GTDB/GTDB89_16S.stagDB) |
-| full-length 16S gene | NCBI | [link](https://www.embl.de/download/zeller/STAG/databases/0.7/genes/16S/NCBI/silva_filtered.stagDB) |
+| full-length 16S gene | GTDB 89 | [link](https://www.embl.de/download/zeller/STAG/databases/0.7/genes/GTDB/16S/GTDB89_16S.stagDB) |
+| full-length 16S gene | NCBI | [link](https://www.embl.de/download/zeller/STAG/databases/0.7/genes/NCBI/16S/silva_filtered.stagDB) |
 
 List of available marker gene stag databases for other marker genes:
 | Gene | Taxonomy used |  Link |
